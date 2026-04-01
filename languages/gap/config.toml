@@ -1,0 +1,4 @@
+name = "GAP"
+grammar = "gap"
+path_suffixes = ["g", "gi", "gd", "tst"]
+line_comments = ["# "]

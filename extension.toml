@@ -1,0 +1,11 @@
+id = "gap-language"
+name = "GAP Language"
+description = "GAP language support using tree-sitter-gap"
+version = "0.0.1"
+schema_version = 1
+authors = ["ThatOtherAndrew"]
+repository = "https://github.com/ThatOtherAndrew/gap-zed"
+
+[grammars.gap]
+repository = "https://github.com/gap-system/tree-sitter-gap"
+rev = "ed2480d42281586932920527823b307bc45052b8"
